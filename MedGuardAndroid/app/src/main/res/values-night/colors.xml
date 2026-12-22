@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand & Semantic Colors (Dark Theme) -->
+    <color name="mg_primary">#4DB6AC</color>
+    <color name="mg_primary_dark">#004D4A</color>
+    <color name="mg_on_primary">#002020</color>
+    <color name="mg_primary_container">#004F4F</color>
+    <color name="mg_on_primary_container">#9EF2EE</color>
+
+    <color name="mg_secondary">#64B5F6</color>
+    <color name="mg_on_secondary">#082340</color>
+    <color name="mg_secondary_container">#1A3A5F</color>
+    <color name="mg_on_secondary_container">#D8E7FF</color>
+
+    <!-- Surfaces & Backgrounds -->
+    <color name="mg_background">#0E1419</color>
+    <color name="mg_on_background">#E6EDF3</color>
+    <color name="mg_surface">#161F27</color>
+    <color name="mg_on_surface">#E6EDF3</color>
+    <color name="mg_surface_variant">#222E38</color>
+    <color name="mg_on_surface_variant">#9FB0C0</color>
+    <color name="mg_outline">#334155</color>
+
+    <!-- Status Colors -->
+    <color name="mg_error">#EF5350</color>
+    <color name="mg_on_error">#2C0B0E</color>
+    <color name="mg_danger">#EF5350</color>
+    <color name="mg_danger_bg">#3B181A</color>
+
+    <color name="mg_warning">#FFB74D</color>
+    <color name="mg_warning_text">#FFB74D</color>
+    <color name="mg_warning_bg">#3A260D</color>
+
+    <color name="mg_success">#66BB6A</color>
+    <color name="mg_safe">#66BB6A</color>
+    <color name="mg_safe_bg">#143319</color>
+
+    <!-- Text Colors -->
+    <color name="mg_text_primary">#E6EDF3</color>
+    <color name="mg_text_secondary">#9FB0C0</color>
+    <color name="mg_text_hint">#6E7F91</color>
+    <color name="mg_on_status">#101820</color>
+</resources>

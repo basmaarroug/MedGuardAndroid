@@ -1,0 +1,272 @@
+[
+  {
+    "molecule_a": "apixaban",
+    "molecule_b": "ibuprofen",
+    "severity": "HIGH",
+    "interaction_type": "PHARMACODYNAMIC",
+    "min_spacing_hours": 0.0,
+    "description": "Significantly increased bleeding risk with a direct oral anticoagulant and an NSAID.",
+    "recommendation": "Avoid ibuprofen and use an alternative approved by the prescribing clinician.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "ciprofloxacin",
+    "molecule_b": "ferrous_sulfate",
+    "severity": "HIGH",
+    "interaction_type": "ABSORPTION",
+    "min_spacing_hours": 4.0,
+    "description": "Iron chelates ciprofloxacin and may reduce its absorption by 50–90%, potentially causing antibiotic treatment failure.",
+    "recommendation": "Separate doses by at least 4 hours. Alternatively, take the antibiotic 2 hours before or 4 hours after iron.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "fluindione",
+    "molecule_b": "ibuprofen",
+    "severity": "HIGH",
+    "interaction_type": "PHARMACODYNAMIC",
+    "min_spacing_hours": 0.0,
+    "description": "Major risk of gastrointestinal bleeding and an unstable INR when fluindione is combined with an NSAID.",
+    "recommendation": "Avoid NSAIDs and contact the prescribing clinician.",
+    "source": "Curated Clinical Guidelines"
+  },
+  {
+    "molecule_a": "ibuprofen",
+    "molecule_b": "diclofenac",
+    "severity": "HIGH",
+    "interaction_type": "DUPLICATE_CLASS",
+    "min_spacing_hours": 0.0,
+    "description": "Therapeutic duplication: combining two NSAIDs offers no added benefit and increases cumulative gastrointestinal and kidney risks.",
+    "recommendation": "Never take two NSAIDs at the same time.",
+    "source": "Curated Clinical Guidelines"
+  },
+  {
+    "molecule_a": "ramipril",
+    "molecule_b": "spironolactone",
+    "severity": "HIGH",
+    "interaction_type": "PHARMACODYNAMIC",
+    "min_spacing_hours": 0.0,
+    "description": "The combined potassium-sparing effects may cause potentially serious hyperkalemia.",
+    "recommendation": "Regular monitoring of blood potassium and creatinine is essential.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "rivaroxaban",
+    "molecule_b": "ibuprofen",
+    "severity": "HIGH",
+    "interaction_type": "PHARMACODYNAMIC",
+    "min_spacing_hours": 0.0,
+    "description": "Combining rivaroxaban with ibuprofen increases bleeding risk.",
+    "recommendation": "Consult a clinician before taking any NSAID.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "tramadol",
+    "molecule_b": "fluoxetine",
+    "severity": "HIGH",
+    "interaction_type": "PHARMACODYNAMIC",
+    "min_spacing_hours": 0.0,
+    "description": "This combination may cause serotonin syndrome and lower the seizure threshold; fluoxetine also inhibits tramadol metabolism (CYP2D6).",
+    "recommendation": "This combination requires medical review.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "warfarin",
+    "molecule_b": "acetylsalicylic_acid",
+    "severity": "HIGH",
+    "interaction_type": "PHARMACODYNAMIC",
+    "min_spacing_hours": 0.0,
+    "description": "A vitamin K antagonist combined with an antiplatelet drug or NSAID can synergistically cause severe bleeding.",
+    "recommendation": "This high-risk combination requires clinician approval and close INR monitoring.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "warfarin",
+    "molecule_b": "diclofenac",
+    "severity": "HIGH",
+    "interaction_type": "PHARMACODYNAMIC",
+    "min_spacing_hours": 0.0,
+    "description": "Combining a vitamin K antagonist with diclofenac substantially increases bleeding risk.",
+    "recommendation": "This combination is relatively contraindicated; seek immediate medical advice.",
+    "source": "Curated Clinical Guidelines"
+  },
+  {
+    "molecule_a": "warfarin",
+    "molecule_b": "ibuprofen",
+    "severity": "HIGH",
+    "interaction_type": "PHARMACODYNAMIC",
+    "min_spacing_hours": 0.0,
+    "description": "This combination is contraindicated or discouraged because gastric irritation and platelet inhibition substantially increase gastrointestinal and systemic bleeding risk.",
+    "recommendation": "Avoid ibuprofen while taking warfarin. Ask a clinician about an alternative pain reliever, such as carefully dosed acetaminophen.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "warfarin",
+    "molecule_b": "ketoprofen",
+    "severity": "HIGH",
+    "interaction_type": "PHARMACODYNAMIC",
+    "min_spacing_hours": 0.0,
+    "description": "A vitamin K antagonist combined with an NSAID carries a very high risk of serious gastrointestinal bleeding.",
+    "recommendation": "Do not combine these medicines without urgent medical advice.",
+    "source": "Curated Clinical Guidelines"
+  },
+  {
+    "molecule_a": "levothyroxine",
+    "molecule_b": "magnesium",
+    "severity": "LOW",
+    "interaction_type": "ABSORPTION",
+    "min_spacing_hours": 4.0,
+    "description": "Magnesium salts may reduce gastrointestinal absorption of levothyroxine.",
+    "recommendation": "Leave 4 hours between doses.",
+    "source": "Curated Clinical Guidelines"
+  },
+  {
+    "molecule_a": "levothyroxine",
+    "molecule_b": "omeprazole",
+    "severity": "LOW",
+    "interaction_type": "ABSORPTION",
+    "min_spacing_hours": 4.0,
+    "description": "Omeprazole raises gastric pH, which may reduce levothyroxine dissolution and absorption.",
+    "recommendation": "Take levothyroxine on an empty stomach in the morning and, if possible, take omeprazole at least 4 hours later.",
+    "source": "Curated Clinical Guidelines"
+  },
+  {
+    "molecule_a": "paracetamol",
+    "molecule_b": "warfarin",
+    "severity": "LOW",
+    "interaction_type": "METABOLIC",
+    "min_spacing_hours": 0.0,
+    "description": "Repeated high-dose acetaminophen (>2 g/day for several days) may slightly increase warfarin's effect.",
+    "recommendation": "Use the lowest effective dose and monitor INR if treatment is prolonged.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "alendronate",
+    "molecule_b": "calcium",
+    "severity": "MODERATE",
+    "interaction_type": "ABSORPTION",
+    "min_spacing_hours": 2.0,
+    "description": "Calcium can almost completely block alendronate absorption when taken together.",
+    "recommendation": "Take alendronate on an empty stomach with a full glass of water, then wait at least 2 hours before taking calcium.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "ciprofloxacin",
+    "molecule_b": "calcium",
+    "severity": "MODERATE",
+    "interaction_type": "ABSORPTION",
+    "min_spacing_hours": 3.0,
+    "description": "Calcium significantly reduces fluoroquinolone absorption through chelation.",
+    "recommendation": "Separate ciprofloxacin and calcium by at least 3 to 4 hours.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "ciprofloxacin",
+    "molecule_b": "magnesium",
+    "severity": "MODERATE",
+    "interaction_type": "ABSORPTION",
+    "min_spacing_hours": 3.0,
+    "description": "Magnesium reduces gastrointestinal absorption of ciprofloxacin.",
+    "recommendation": "Leave at least 3 hours between doses.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "clopidogrel",
+    "molecule_b": "omeprazole",
+    "severity": "MODERATE",
+    "interaction_type": "METABOLIC",
+    "min_spacing_hours": 0.0,
+    "description": "Omeprazole inhibits CYP2C19, which is needed to activate clopidogrel, and may reduce its antiplatelet effect.",
+    "recommendation": "Ask a clinician about an alternative proton pump inhibitor with less effect on CYP2C19, such as pantoprazole.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "doxycycline",
+    "molecule_b": "calcium",
+    "severity": "MODERATE",
+    "interaction_type": "ABSORPTION",
+    "min_spacing_hours": 2.0,
+    "description": "Calcium reduces gastrointestinal absorption of tetracyclines.",
+    "recommendation": "Separate doxycycline and calcium by at least 2 hours.",
+    "source": "Curated Clinical Guidelines"
+  },
+  {
+    "molecule_a": "doxycycline",
+    "molecule_b": "ferrous_sulfate",
+    "severity": "MODERATE",
+    "interaction_type": "ABSORPTION",
+    "min_spacing_hours": 3.0,
+    "description": "Iron reduces intestinal absorption of doxycycline.",
+    "recommendation": "Leave at least 3 hours between doses.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "furosemide",
+    "molecule_b": "digoxin",
+    "severity": "MODERATE",
+    "interaction_type": "PHARMACODYNAMIC",
+    "min_spacing_hours": 0.0,
+    "description": "Furosemide-induced hypokalemia can greatly increase digoxin's cardiac toxicity.",
+    "recommendation": "Regularly monitor blood potassium and signs of digoxin toxicity.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "ibuprofen",
+    "molecule_b": "acetylsalicylic_acid",
+    "severity": "MODERATE",
+    "interaction_type": "PHARMACODYNAMIC",
+    "min_spacing_hours": 2.0,
+    "description": "Ibuprofen may reduce the cardioprotective antiplatelet effect of low-dose aspirin and increase the risk of gastric ulcers.",
+    "recommendation": "Avoid regular combined use. If a one-time combination is necessary, take aspirin at least 2 hours before ibuprofen.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "ibuprofen",
+    "molecule_b": "prednisone",
+    "severity": "MODERATE",
+    "interaction_type": "PHARMACODYNAMIC",
+    "min_spacing_hours": 0.0,
+    "description": "This combination increases the risk of ulcers and gastrointestinal bleeding.",
+    "recommendation": "Avoid this combination, or use it with a gastroprotective medicine only on medical advice.",
+    "source": "Curated Clinical Guidelines"
+  },
+  {
+    "molecule_a": "levothyroxine",
+    "molecule_b": "calcium",
+    "severity": "MODERATE",
+    "interaction_type": "ABSORPTION",
+    "min_spacing_hours": 4.0,
+    "description": "Calcium reduces intestinal levothyroxine absorption through chelation.",
+    "recommendation": "Separate levothyroxine (taken on an empty stomach) and calcium by at least 4 hours.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "levothyroxine",
+    "molecule_b": "ferrous_sulfate",
+    "severity": "MODERATE",
+    "interaction_type": "ABSORPTION",
+    "min_spacing_hours": 4.0,
+    "description": "Iron forms insoluble complexes with levothyroxine in the digestive tract, greatly reducing its absorption and thyroid treatment effectiveness.",
+    "recommendation": "Separate levothyroxine and iron by at least 4 hours. Take levothyroxine on an empty stomach in the morning and iron at lunch or dinner.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "ramipril",
+    "molecule_b": "ibuprofen",
+    "severity": "MODERATE",
+    "interaction_type": "PHARMACODYNAMIC",
+    "min_spacing_hours": 0.0,
+    "description": "NSAIDs reduce the blood-pressure-lowering effect of ACE inhibitors and increase the risk of acute kidney injury, especially with dehydration or a diuretic.",
+    "recommendation": "Limit NSAID use and monitor blood pressure and kidney function.",
+    "source": "Curated Clinical Guidelines / OpenFDA"
+  },
+  {
+    "molecule_a": "simvastatin",
+    "molecule_b": "azithromycin",
+    "severity": "MODERATE",
+    "interaction_type": "METABOLIC",
+    "min_spacing_hours": 0.0,
+    "description": "Combining a statin with a macrolide increases the risk of muscle toxicity, including muscle pain and rhabdomyolysis.",
+    "recommendation": "Report any unexplained muscle pain to a clinician.",
+    "source": "Curated Clinical Guidelines"
+  }
+]

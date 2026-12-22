@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mg_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 1. Greeting Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvGreeting"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/greeting_default"
+                android:textAppearance="?attr/textAppearanceHeadlineMedium"
+                android:textColor="@color/mg_text_primary" />
+
+            <TextView
+                android:id="@+id/tvGreetingInitials"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_avatar_pill"
+                android:gravity="center"
+                android:textColor="@color/mg_on_primary"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="16dp"
+            android:text="@string/subtitle_header"
+            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:textColor="@color/mg_text_secondary" />
+
+        <!-- 2. Scanner une ordonnance Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardScan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="@color/mg_surface"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="3dp"
+            app:strokeColor="@color/mg_outline"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/home_scan_title"
+                    android:textAppearance="?attr/textAppearanceTitleLarge"
+                    android:textColor="@color/mg_text_primary" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnCamera"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="1"
+                        android:minHeight="52dp"
+                        android:text="@string/btn_camera"
+                        android:textAppearance="?attr/textAppearanceLabelLarge"
+                        android:textColor="@color/mg_primary"
+                        app:cornerRadius="16dp"
+                        app:icon="@drawable/ic_camera"
+                        app:iconTint="@color/mg_primary"
+                        app:strokeColor="@color/mg_outline" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnGallery"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:minHeight="52dp"
+                        android:text="@string/btn_gallery"
+                        android:textAppearance="?attr/textAppearanceLabelLarge"
+                        android:textColor="@color/mg_primary"
+                        app:cornerRadius="16dp"
+                        app:icon="@drawable/ic_gallery"
+                        app:iconTint="@color/mg_primary"
+                        app:strokeColor="@color/mg_outline" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvSelectedCount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/no_images_selected"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="@color/mg_text_secondary" />
+
+                <!-- Thumbnails of selected photos with remove (X) button -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvSelectedThumbnails"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:clipToPadding="false"
+                    android:visibility="gone" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAnalyze"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:enabled="false"
+                    android:minHeight="56dp"
+                    android:text="@string/btn_analyze"
+                    android:textAppearance="?attr/textAppearanceTitleMedium"
+                    android:textColor="@color/selector_btn_on_primary"
+                    app:backgroundTint="@color/selector_btn_primary"
+                    app:cornerRadius="16dp" />
+
+                <!-- Loading indicator + message -->
+                <LinearLayout
+                    android:id="@+id/layoutLoading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <com.google.android.material.progressindicator.LinearProgressIndicator
+                        android:id="@+id/progressAnalyze"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:indeterminate="true"
+                        app:indicatorColor="@color/mg_primary"
+                        app:trackColor="@color/mg_surface_variant" />
+
+                    <TextView
+                        android:id="@+id/tvLoadingMessage"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:gravity="center"
+                        android:text="@string/analyzing_message"
+                        android:textAppearance="?attr/textAppearanceBodyMedium"
+                        android:textColor="@color/mg_primary" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 3. Empty State (shown when no analysis exists yet) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardEmptyState"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="@color/mg_surface"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="2dp"
+            app:strokeColor="@color/mg_outline"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:contentDescription="@string/cd_info_icon"
+                    android:src="@drawable/ic_info"
+                    app:tint="@color/mg_primary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center"
+                    android:text="@string/home_empty_title"
+                    android:textAppearance="?attr/textAppearanceTitleMedium"
+                    android:textColor="@color/mg_text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:gravity="center"
+                    android:text="@string/home_empty_body"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="@color/mg_text_secondary" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 4. Summary Card (shown after analysis) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone"
+            app:cardBackgroundColor="@color/mg_surface"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="3dp"
+            app:strokeColor="@color/mg_outline"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <FrameLayout
+                        android:layout_width="96dp"
+                        android:layout_height="96dp">
+
+                        <com.google.android.material.progressindicator.CircularProgressIndicator
+                            android:id="@+id/gaugeSafetyScore"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            android:max="100"
+                            android:progress="0"
+                            app:indicatorSize="92dp"
+                            app:trackColor="@color/mg_surface_variant"
+                            app:trackThickness="10dp" />
+
+                        <TextView
+                            android:id="@+id/tvSafetyScoreValue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:text="@string/safety_score_default"
+                            android:textAppearance="?attr/textAppearanceHeadlineMedium"
+                            android:textColor="@color/mg_text_primary" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/section_safety_score"
+                            android:textAppearance="?attr/textAppearanceBodySmall"
+                            android:textColor="@color/mg_text_secondary" />
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chipSafetyLevel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:checkable="false"
+                            android:clickable="false"
+                            android:text="@string/safety_level_safe"
+                            android:textAppearance="?attr/textAppearanceLabelLarge"
+                            android:textStyle="bold"
+                            app:chipCornerRadius="12dp"
+                            app:chipMinTouchTargetSize="0dp"
+                            app:chipStrokeWidth="0dp"
+                            app:ensureMinTouchTargetSize="false" />
+
+                        <TextView
+                            android:id="@+id/tvSafetySummary"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:textAppearance="?attr/textAppearanceBodyMedium"
+                            android:textColor="@color/mg_text_primary" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Accessibility TTS Controls -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnListenSummary"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:contentDescription="@string/cd_listen_summary"
+                        android:minHeight="48dp"
+                        android:text="@string/btn_listen_summary"
+                        android:textAppearance="?attr/textAppearanceLabelLarge"
+                        android:textColor="@color/mg_primary"
+                        app:cornerRadius="16dp"
+                        app:icon="@drawable/ic_volume_up"
+                        app:iconTint="@color/mg_primary"
+                        app:strokeColor="@color/mg_primary" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnStopSpeech"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:contentDescription="@string/cd_stop_tts"
+                        android:minHeight="48dp"
+                        android:text="@string/btn_stop_tts"
+                        android:textAppearance="?attr/textAppearanceLabelLarge"
+                        android:textColor="@color/mg_danger"
+                        android:visibility="gone"
+                        app:cornerRadius="16dp"
+                        app:icon="@drawable/ic_stop"
+                        app:iconTint="@color/mg_danger"
+                        app:strokeColor="@color/mg_danger" />
+                </LinearLayout>
+
+                <!-- Partager au médecin button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnShareDoctor"
+                    style="@style/Widget.Material3.Button.ElevatedButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:contentDescription="@string/cd_share_doctor"
+                    android:minHeight="52dp"
+                    android:text="@string/btn_share_doctor"
+                    android:textAppearance="?attr/textAppearanceTitleMedium"
+                    android:textColor="@color/selector_btn_on_primary"
+                    app:backgroundTint="@color/selector_btn_primary"
+                    app:cornerRadius="16dp"
+                    app:icon="@drawable/ic_info"
+                    app:iconTint="@color/selector_btn_on_primary" />
+
+                <!-- Shortcut buttons to Médicaments, Alertes, Planning (wraps cleanly on large font sizes) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnShortcutMeds"
+                        style="@style/Widget.Material3.Button.TonalButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="2"
+                        android:minHeight="48dp"
+                        android:paddingHorizontal="6dp"
+                        android:text="@string/nav_meds"
+                        android:textAppearance="?attr/textAppearanceLabelMedium"
+                        app:cornerRadius="16dp"
+                        app:icon="@drawable/ic_medication"
+                        app:iconGravity="top"
+                        app:iconPadding="4dp" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnShortcutAlerts"
+                        style="@style/Widget.Material3.Button.TonalButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="4dp"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="2"
+                        android:minHeight="48dp"
+                        android:paddingHorizontal="6dp"
+                        android:text="@string/nav_alerts"
+                        android:textAppearance="?attr/textAppearanceLabelMedium"
+                        app:cornerRadius="16dp"
+                        app:icon="@drawable/ic_warning"
+                        app:iconGravity="top"
+                        app:iconPadding="4dp" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnShortcutSchedule"
+                        style="@style/Widget.Material3.Button.TonalButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="2"
+                        android:minHeight="48dp"
+                        android:paddingHorizontal="6dp"
+                        android:text="@string/nav_schedule"
+                        android:textAppearance="?attr/textAppearanceLabelMedium"
+                        app:cornerRadius="16dp"
+                        app:icon="@drawable/ic_schedule"
+                        app:iconGravity="top"
+                        app:iconPadding="4dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

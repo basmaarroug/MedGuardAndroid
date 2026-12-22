@@ -1,0 +1,87 @@
+{
+  "paracetamol": {
+    "max_daily_mg": 4000.0,
+    "warning_ratio": 0.75,
+    "clinical_note": "Risk of severe liver toxicity above 4,000 mg/day in adults (3,000 mg/day in higher-risk patients)."
+  },
+  "ibuprofen": {
+    "max_daily_mg": 2400.0,
+    "warning_ratio": 0.5,
+    "clinical_note": "Maximum prescription dose: 2,400 mg/day (1,200 mg/day for over-the-counter use). Gastrointestinal and kidney risks apply."
+  },
+  "ketoprofen": {
+    "max_daily_mg": 200.0,
+    "warning_ratio": 0.8,
+    "clinical_note": "Do not exceed 200 mg/day (risk of gastrointestinal bleeding and kidney injury)."
+  },
+  "diclofenac": {
+    "max_daily_mg": 150.0,
+    "warning_ratio": 0.8,
+    "clinical_note": "Maximum oral dose: 150 mg/day."
+  },
+  "acetylsalicylic_acid": {
+    "max_daily_mg": 3000.0,
+    "warning_ratio": 0.8,
+    "clinical_note": "Usual antiplatelet dose: 75–300 mg/day; maximum pain-relief dose: 3,000 mg/day."
+  },
+  "tramadol": {
+    "max_daily_mg": 400.0,
+    "warning_ratio": 0.75,
+    "clinical_note": "Do not exceed 400 mg/day (risk of respiratory depression and seizures)."
+  },
+  "metformin": {
+    "max_daily_mg": 3000.0,
+    "warning_ratio": 0.85,
+    "clinical_note": "Maximum daily dose: 3,000 mg/day, divided with meals."
+  },
+  "amoxicillin": {
+    "max_daily_mg": 3000.0,
+    "warning_ratio": 0.85,
+    "clinical_note": "Usual maximum adult dose: 3 g/day (except for certain severe infections)."
+  },
+  "ciprofloxacin": {
+    "max_daily_mg": 1500.0,
+    "warning_ratio": 0.85,
+    "clinical_note": "Maximum oral dose: 1,500 mg/day."
+  },
+  "omeprazole": {
+    "max_daily_mg": 40.0,
+    "warning_ratio": 0.9,
+    "clinical_note": "Usual maximum dose: 40 mg/day."
+  },
+  "simvastatin": {
+    "max_daily_mg": 80.0,
+    "warning_ratio": 0.75,
+    "clinical_note": "An 80 mg/day dose carries an increased risk of rhabdomyolysis."
+  },
+  "atorvastatin": {
+    "max_daily_mg": 80.0,
+    "warning_ratio": 0.85,
+    "clinical_note": "Dose maximale : 80 mg/jour."
+  },
+  "ramipril": {
+    "max_daily_mg": 10.0,
+    "warning_ratio": 0.9,
+    "clinical_note": "Dose maximale usuelle : 10 mg/jour."
+  },
+  "levothyroxine": {
+    "max_daily_mg": 0.3,
+    "warning_ratio": 0.8,
+    "clinical_note": "Dose is expressed in micrograms (µg); doses above 300 µg/day are rarely used."
+  },
+  "warfarin": {
+    "max_daily_mg": 15.0,
+    "warning_ratio": 0.7,
+    "clinical_note": "Narrow therapeutic range; dosing must be carefully adjusted according to INR."
+  },
+  "furosemide": {
+    "max_daily_mg": 600.0,
+    "warning_ratio": 0.8,
+    "clinical_note": "Monitor electrolytes and kidney function."
+  },
+  "ferrous_sulfate": {
+    "max_daily_mg": 240.0,
+    "warning_ratio": 0.85,
+    "clinical_note": "For elemental iron, the adult dose rarely exceeds 200–240 mg/day."
+  }
+}

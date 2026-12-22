@@ -1,0 +1,190 @@
+<resources>
+    <!-- App & Navigation -->
+    <string name="app_name">MedGuard AI</string>
+    <string name="welcome_message">Your smart medication safety assistant</string>
+    <string name="welcome_back_named">Welcome back, %1$s</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_meds">Medications</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_profile">Profile</string>
+    <string name="btn_go_to_home">Go to Home</string>
+
+    <!-- Greeting & Home -->
+    <string name="greeting_default">Hello</string>
+    <string name="greeting_named">Hello, %1$s</string>
+    <string name="subtitle_header">Verify your prescriptions, drug interactions, and dosing schedule</string>
+    <string name="home_scan_title">Scan a Prescription</string>
+    <string name="btn_camera">Camera</string>
+    <string name="btn_gallery">Gallery</string>
+    <string name="btn_analyze">Analyze Treatment</string>
+    <string name="no_images_selected">No photos selected</string>
+    <string name="photos_ready_count">%1$d photo(s) ready for AI analysis</string>
+    <string name="analyzing_message">Analyzing in progress, this may take a few moments</string>
+    <string name="home_empty_title">No Saved Analyses</string>
+    <string name="home_empty_body">No prescriptions scanned yet. Tap Camera or Gallery to run your first safety check.</string>
+    <string name="shortcut_count_format">%1$s (%2$d)</string>
+
+    <!-- Safety Levels -->
+    <string name="section_safety_score">Treatment Safety Score</string>
+    <string name="safety_level_safe">SAFE</string>
+    <string name="safety_level_caution">CAUTION</string>
+    <string name="safety_level_danger">DANGER</string>
+    <string name="safety_level_pending">PENDING</string>
+    <string name="safety_score_placeholder">--</string>
+    <string name="safety_score_default">100</string>
+    <string name="safety_pending_summary">Scan a prescription from the home screen to check for interactions.</string>
+
+    <!-- Medications -->
+    <string name="section_medications">Detected Medications (Editable)</string>
+    <string name="btn_add_medication">+ Add</string>
+    <string name="med_dci_format">INN: %1$s</string>
+    <string name="med_dosage_unknown">Dosage to verify</string>
+    <string name="med_posology_format">%1$s • %2$dx/day%3$s</string>
+    <string name="med_needs_review">Needs Review</string>
+    <string name="meds_empty_title">No Analyzed Prescriptions</string>
+    <string name="meds_empty_body">Scan your prescription from the home screen to view and edit your medications.</string>
+
+    <!-- Edit Medication Dialog -->
+    <string name="dialog_edit_med_title">Edit Medication</string>
+    <string name="dialog_add_med_title">Add Medication</string>
+    <string name="hint_med_name">Medication name (e.g., Tylenol)</string>
+    <string name="hint_dosage_value">Dosage (e.g., 500)</string>
+    <string name="hint_frequency">Frequency per day (1 to 12)</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_recalculate">Recalculate</string>
+    <string name="error_med_name_required">Medication name required.</string>
+
+    <!-- Alerts -->
+    <string name="section_alerts">Alerts &amp; Interactions</string>
+    <string name="filter_all">All</string>
+    <string name="filter_high">Critical</string>
+    <string name="filter_moderate">Moderate</string>
+    <string name="filter_low">Low</string>
+    <string name="alert_advice_format">Recommendation: %1$s</string>
+    <string name="alerts_empty_title">No Alerts Detected</string>
+    <string name="alerts_empty_disclaimer">This automated verification is provided for informational purposes and does not replace the advice of your pharmacist or physician.</string>
+
+    <!-- Schedule & Notifications -->
+    <string name="section_schedule">Smart Daily Schedule</string>
+    <string name="moment_matin">Morning</string>
+    <string name="moment_midi">Midday</string>
+    <string name="moment_soir">Evening</string>
+    <string name="moment_coucher">Bedtime</string>
+    <string name="schedule_shifted_badge">Shifted</string>
+    <string name="schedule_taken_checkbox">Taken</string>
+    <string name="switch_activate_reminders">Enable Reminders</string>
+    <string name="switch_reminders_subtitle">Daily notifications at recommended times</string>
+    <string name="schedule_empty_title">No Schedule Available</string>
+    <string name="schedule_empty_body">Analyze your prescription from the home screen to generate an automatically spaced schedule.</string>
+    <string name="msg_no_schedule_to_program">No schedule to program.</string>
+    <string name="msg_reminders_enabled_count">%1$d daily reminder(s) enabled.</string>
+    <string name="msg_reminders_disabled">Daily reminders disabled.</string>
+    <string name="msg_notification_permission_denied">Notification permission denied. Cannot enable reminders.</string>
+
+    <!-- Auth: Login & Register -->
+    <string name="login_subtitle">Sign in to access your prescriptions, alerts, and reminders.</string>
+    <string name="login_card_title">Sign In</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Your credentials are stored locally and encrypted on your device.</string>
+    <string name="hint_full_name">First or last name (optional)</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_password_min">Password (min. 6 characters)</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_register">Create Account</string>
+    <string name="btn_guest">Continue as Guest</string>
+    <string name="error_email_empty">Please enter your email address.</string>
+    <string name="error_email_invalid">Invalid email address.</string>
+    <string name="error_password_empty">Please enter your password.</string>
+    <string name="error_password_short">Password must be at least 6 characters.</string>
+    <string name="error_confirm_password_empty">Please confirm your password.</string>
+    <string name="error_passwords_mismatch">Passwords do not match.</string>
+    <string name="error_account_exists">An account already exists with this email address.</string>
+    <string name="error_account_not_found">No account found for this email address.</string>
+    <string name="error_wrong_password">Incorrect password.</string>
+    <string name="error_login_generic">Invalid credentials.</string>
+    <string name="error_register_generic">Failed to create account.</string>
+    <string name="user_guest_name">Guest</string>
+    <string name="user_default_name">Patient</string>
+
+    <!-- Profile -->
+    <string name="profile_guest_subtitle">Local guest session</string>
+    <string name="profile_notifications_title">Notifications</string>
+    <string name="profile_notifications_perm_off">System permission disabled — tap to enable</string>
+    <string name="profile_notifications_active">Daily reminders enabled</string>
+    <string name="profile_notifications_ready">Authorized • Enable reminders from Schedule</string>
+    <string name="profile_about_title">About</string>
+    <string name="profile_about_subtitle">MedGuard AI v1.0 • Polypharmacy Assistant</string>
+    <string name="profile_about_dialog_title">About MedGuard AI</string>
+    <string name="profile_about_dialog_message">MedGuard AI v1.0\n\nIntelligent assistant for polypharmacy patients:\n• Prescription OCR &amp; biomedical NLP extraction\n• Interaction and overdose detection via knowledge graph\n• Time scheduling with automatic spacing\n\nAdherence support tool — does not replace medical advice.</string>
+    <string name="profile_disclaimer">MedGuard AI is a support tool and does not replace the advice of a physician or pharmacist.</string>
+    <string name="btn_logout">Sign Out</string>
+    <string name="btn_close">Close</string>
+
+    <!-- Network & Camera Errors -->
+    <string name="action_retry">Retry</string>
+    <string name="error_camera_permission">Camera permission denied.</string>
+    <string name="error_camera_folder">Failed to create photo directory.</string>
+    <string name="error_camera_generic">Camera error: %1$s</string>
+    <string name="error_image_read">Image read error: %1$s</string>
+    <string name="error_no_meds_detected">No medications detected. Try taking a clearer photo.</string>
+    <string name="error_server_code">Server error (%1$d): %2$s</string>
+    <string name="error_recheck_code">Recalculation failed (%1$d): %2$s</string>
+    <string name="error_server_unreachable">Server unreachable (%1$s)</string>
+    <string name="error_timeout_analyze">Timeout exceeded (60s) during AI analysis</string>
+    <string name="error_timeout_recheck">Timeout exceeded during recalculation</string>
+    <string name="error_network_generic">Network error: %1$s</string>
+    <string name="error_unknown">unknown</string>
+    <string name="error_unexpected_server">unexpected error</string>
+    <string name="error_unreadable_server">unable to read response</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_app_logo">MedGuard AI Logo</string>
+    <string name="cd_selected_photo">Selected prescription photo</string>
+    <string name="cd_remove_photo">Remove this photo</string>
+    <string name="cd_info_icon">Information</string>
+    <string name="cd_medication_icon">Medication icon</string>
+    <string name="cd_edit_medication">Edit medication</string>
+    <string name="cd_delete_medication">Delete medication</string>
+    <string name="cd_alert_severity_icon">Alert severity icon</string>
+    <string name="cd_no_alerts_icon">No alerts detected</string>
+    <string name="cd_moment_icon">Dosing moment icon</string>
+    <string name="cd_reminders_icon">Daily reminders icon</string>
+    <string name="cd_notifications_row">Notification settings</string>
+    <string name="cd_about_row">About information</string>
+    <string name="cd_warning_disclaimer">Important medical warning</string>
+    <string name="cd_dosage_unit">Dosage unit</string>
+
+    <!-- Accessibility Text-to-Speech -->
+    <string name="btn_listen_summary">Listen to Summary</string>
+    <string name="btn_stop_tts">Stop</string>
+    <string name="cd_listen_summary">Listen to vocal treatment summary</string>
+    <string name="cd_stop_tts">Stop vocal reading</string>
+    <string name="tts_not_ready">Initializing text-to-speech…</string>
+    <string name="tts_unavailable">English text-to-speech voice is unavailable on this device.</string>
+    <string name="tts_nothing_to_read">No analysis available to read.</string>
+
+    <!-- Patient Medical Profile & Allergies -->
+    <string name="medical_profile_title">Medical Profile &amp; Allergies</string>
+    <string name="medical_profile_subtitle">Automatically accounted for during each scan</string>
+    <string name="medical_allergies_label">Known Allergies</string>
+    <string name="allergy_penicillin">Penicillin</string>
+    <string name="allergy_aspirin">Aspirin</string>
+    <string name="allergy_nsaid">NSAIDs (Anti-inflammatory)</string>
+    <string name="hint_other_allergies">Other allergies (comma separated)</string>
+    <string name="medical_conditions_label">Physiological Conditions</string>
+    <string name="condition_pregnant">Pregnancy</string>
+    <string name="condition_renal">Renal Insufficiency</string>
+    <string name="btn_save_medical_profile">Save Medical Profile</string>
+    <string name="msg_medical_profile_saved">Medical profile saved locally.</string>
+    <string name="msg_medical_profile_rechecked">Profile saved and treatment re-evaluated.</string>
+
+    <!-- PDF Export & Share -->
+    <string name="btn_share_doctor">Share with Physician</string>
+    <string name="cd_share_doctor">Share PDF report with physician or pharmacist</string>
+    <string name="msg_exporting_pdf">Generating PDF medical report…</string>
+    <string name="error_export_pdf">Failed to generate or share PDF report: %1$s</string>
+    <string name="share_pdf_chooser_title">Share Medical PDF Report</string>
+</resources>

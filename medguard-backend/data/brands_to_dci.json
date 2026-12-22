@@ -1,0 +1,500 @@
+{
+  "molecules": {
+    "paracetamol": {
+      "display_name": "Acetaminophen",
+      "drug_class": "analgesic_antipyretic",
+      "brands": [
+        "doliprane",
+        "efferalgan",
+        "dafalgan",
+        "tylenol",
+        "panadol",
+        "paracetamol",
+        "acetaminophen",
+        "paracétamol",
+        "dolko",
+        "claradol"
+      ]
+    },
+    "ibuprofen": {
+      "display_name": "Ibuprofen",
+      "drug_class": "nsaid",
+      "brands": [
+        "advil",
+        "nurofen",
+        "spifen",
+        "ibuprofene",
+        "ibuprofen",
+        "ibuprofène",
+        "antarène",
+        "antarene",
+        "motrin",
+        "brufen"
+      ]
+    },
+    "ketoprofen": {
+      "display_name": "Ketoprofen",
+      "drug_class": "nsaid",
+      "brands": [
+        "profenid",
+        "ketum",
+        "ketoprofene",
+        "kétoprofène",
+        "ketoprofen"
+      ]
+    },
+    "diclofenac": {
+      "display_name": "Diclofenac",
+      "drug_class": "nsaid",
+      "brands": [
+        "voltarene",
+        "voltarène",
+        "diclofenac",
+        "diclofénac",
+        "flector"
+      ]
+    },
+    "acetylsalicylic_acid": {
+      "display_name": "Acetylsalicylic acid (Aspirin)",
+      "drug_class": "antiplatelet_nsaid",
+      "brands": [
+        "kardegic",
+        "kardégic",
+        "aspegic",
+        "aspégic",
+        "aspirine",
+        "aspirin",
+        "acide acetylsalicylique",
+        "acide acétylsalicylique"
+      ]
+    },
+    "warfarin": {
+      "display_name": "Warfarin",
+      "drug_class": "anticoagulant_vka",
+      "brands": [
+        "coumadine",
+        "coumadin",
+        "warfarine",
+        "warfarin"
+      ]
+    },
+    "fluindione": {
+      "display_name": "Fluindione",
+      "drug_class": "anticoagulant_vka",
+      "brands": [
+        "previscan",
+        "préviscan",
+        "fluindione"
+      ]
+    },
+    "apixaban": {
+      "display_name": "Apixaban",
+      "drug_class": "anticoagulant_doac",
+      "brands": [
+        "eliquis",
+        "apixaban"
+      ]
+    },
+    "rivaroxaban": {
+      "display_name": "Rivaroxaban",
+      "drug_class": "anticoagulant_doac",
+      "brands": [
+        "xarelto",
+        "rivaroxaban"
+      ]
+    },
+    "clopidogrel": {
+      "display_name": "Clopidogrel",
+      "drug_class": "antiplatelet",
+      "brands": [
+        "plavix",
+        "clopidogrel"
+      ]
+    },
+    "levothyroxine": {
+      "display_name": "Levothyroxine",
+      "drug_class": "thyroid_hormone",
+      "fasting_priority": true,
+      "brands": [
+        "levothyrox",
+        "lévothyrox",
+        "l-thyroxine",
+        "euthyrox",
+        "synthroid",
+        "levothyroxine",
+        "lévothyroxine",
+        "thyrofix"
+      ]
+    },
+    "ferrous_sulfate": {
+      "display_name": "Iron (Ferrous sulfate)",
+      "drug_class": "mineral_iron",
+      "brands": [
+        "tardyferon",
+        "tardyféron",
+        "ferograd",
+        "timofral",
+        "fero-grad",
+        "ferrous sulfate",
+        "sulfate ferreux",
+        "fer",
+        "iron",
+        "fumafer"
+      ]
+    },
+    "calcium": {
+      "display_name": "Calcium",
+      "drug_class": "mineral_calcium",
+      "brands": [
+        "cacit",
+        "caltrate",
+        "orocal",
+        "calperos",
+        "ideos",
+        "idéos",
+        "calcium",
+        "carbonate de calcium",
+        "calcium carbonate"
+      ]
+    },
+    "magnesium": {
+      "display_name": "Magnesium",
+      "drug_class": "mineral_magnesium",
+      "brands": [
+        "magne b6",
+        "magné b6",
+        "megamag",
+        "magnesium",
+        "magnésium"
+      ]
+    },
+    "ciprofloxacin": {
+      "display_name": "Ciprofloxacin",
+      "drug_class": "antibiotic_fluoroquinolone",
+      "brands": [
+        "ciflox",
+        "cipro",
+        "ciprofloxacine",
+        "ciprofloxacin"
+      ]
+    },
+    "amoxicillin": {
+      "display_name": "Amoxicillin",
+      "drug_class": "antibiotic_penicillin",
+      "brands": [
+        "clamoxyl",
+        "augmentin",
+        "amoxicilline",
+        "amoxicillin",
+        "amoxil"
+      ]
+    },
+    "azithromycin": {
+      "display_name": "Azithromycin",
+      "drug_class": "antibiotic_macrolide",
+      "brands": [
+        "zithromax",
+        "azithromycine",
+        "azithromycin"
+      ]
+    },
+    "doxycycline": {
+      "display_name": "Doxycycline",
+      "drug_class": "antibiotic_tetracycline",
+      "brands": [
+        "doxycycline",
+        "tolexine",
+        "doxypalu",
+        "vibramycin"
+      ]
+    },
+    "metformin": {
+      "display_name": "Metformin",
+      "drug_class": "antidiabetic_biguanide",
+      "brands": [
+        "glucophage",
+        "stagid",
+        "metformine",
+        "metformin",
+        "eucreas"
+      ]
+    },
+    "omeprazole": {
+      "display_name": "Omeprazole",
+      "drug_class": "ppi",
+      "fasting_priority": true,
+      "brands": [
+        "mopral",
+        "zoltum",
+        "prilosec",
+        "omeprazole",
+        "oméprazole",
+        "inexium",
+        "esomeprazole",
+        "ésoméprazole"
+      ]
+    },
+    "simvastatin": {
+      "display_name": "Simvastatin",
+      "drug_class": "statin",
+      "evening_preferred": true,
+      "brands": [
+        "zocor",
+        "lodales",
+        "simvastatine",
+        "simvastatin"
+      ]
+    },
+    "atorvastatin": {
+      "display_name": "Atorvastatin",
+      "drug_class": "statin",
+      "brands": [
+        "tahor",
+        "lipitor",
+        "atorvastatine",
+        "atorvastatin"
+      ]
+    },
+    "ramipril": {
+      "display_name": "Ramipril",
+      "drug_class": "ace_inhibitor",
+      "brands": [
+        "triatec",
+        "ramipril",
+        "altace"
+      ]
+    },
+    "lisinopril": {
+      "display_name": "Lisinopril",
+      "drug_class": "ace_inhibitor",
+      "brands": [
+        "zestril",
+        "prinivil",
+        "lisinopril"
+      ]
+    },
+    "furosemide": {
+      "display_name": "Furosemide",
+      "drug_class": "loop_diuretic",
+      "brands": [
+        "lasilix",
+        "lasix",
+        "furosemide",
+        "furosémide"
+      ]
+    },
+    "spironolactone": {
+      "display_name": "Spironolactone",
+      "drug_class": "potassium_sparing_diuretic",
+      "brands": [
+        "aldactone",
+        "spironolactone"
+      ]
+    },
+    "tramadol": {
+      "display_name": "Tramadol",
+      "drug_class": "opioid_analgesic",
+      "brands": [
+        "topalgic",
+        "contramal",
+        "ixprim",
+        "zaldiar",
+        "tramadol",
+        "ultram"
+      ]
+    },
+    "fluoxetine": {
+      "display_name": "Fluoxetine",
+      "drug_class": "ssri",
+      "brands": [
+        "prozac",
+        "fluoxetine",
+        "fluoxétine"
+      ]
+    },
+    "digoxin": {
+      "display_name": "Digoxin",
+      "drug_class": "cardiac_glycoside",
+      "brands": [
+        "digoxine",
+        "digoxin",
+        "lanoxin",
+        "hemigoxine"
+      ]
+    },
+    "prednisone": {
+      "display_name": "Prednisone",
+      "drug_class": "corticosteroid",
+      "brands": [
+        "cortancyl",
+        "prednisone",
+        "solupred",
+        "prednisolone"
+      ]
+    },
+    "alendronate": {
+      "display_name": "Alendronate",
+      "drug_class": "bisphosphonate",
+      "fasting_priority": true,
+      "brands": [
+        "fosamax",
+        "alendronate",
+        "acide alendronique"
+      ]
+    }
+  },
+  "flat_lookup": {
+    "doliprane": "paracetamol",
+    "efferalgan": "paracetamol",
+    "dafalgan": "paracetamol",
+    "tylenol": "paracetamol",
+    "panadol": "paracetamol",
+    "paracetamol": "paracetamol",
+    "acetaminophen": "paracetamol",
+    "paracétamol": "paracetamol",
+    "dolko": "paracetamol",
+    "claradol": "paracetamol",
+    "advil": "ibuprofen",
+    "nurofen": "ibuprofen",
+    "spifen": "ibuprofen",
+    "ibuprofene": "ibuprofen",
+    "ibuprofen": "ibuprofen",
+    "ibuprofène": "ibuprofen",
+    "antarène": "ibuprofen",
+    "antarene": "ibuprofen",
+    "motrin": "ibuprofen",
+    "brufen": "ibuprofen",
+    "profenid": "ketoprofen",
+    "ketum": "ketoprofen",
+    "ketoprofene": "ketoprofen",
+    "kétoprofène": "ketoprofen",
+    "ketoprofen": "ketoprofen",
+    "voltarene": "diclofenac",
+    "voltarène": "diclofenac",
+    "diclofenac": "diclofenac",
+    "diclofénac": "diclofenac",
+    "flector": "diclofenac",
+    "kardegic": "acetylsalicylic_acid",
+    "kardégic": "acetylsalicylic_acid",
+    "aspegic": "acetylsalicylic_acid",
+    "aspégic": "acetylsalicylic_acid",
+    "aspirine": "acetylsalicylic_acid",
+    "aspirin": "acetylsalicylic_acid",
+    "acide acetylsalicylique": "acetylsalicylic_acid",
+    "acide acétylsalicylique": "acetylsalicylic_acid",
+    "coumadine": "warfarin",
+    "coumadin": "warfarin",
+    "warfarine": "warfarin",
+    "warfarin": "warfarin",
+    "previscan": "fluindione",
+    "préviscan": "fluindione",
+    "fluindione": "fluindione",
+    "eliquis": "apixaban",
+    "apixaban": "apixaban",
+    "xarelto": "rivaroxaban",
+    "rivaroxaban": "rivaroxaban",
+    "plavix": "clopidogrel",
+    "clopidogrel": "clopidogrel",
+    "levothyrox": "levothyroxine",
+    "lévothyrox": "levothyroxine",
+    "l-thyroxine": "levothyroxine",
+    "euthyrox": "levothyroxine",
+    "synthroid": "levothyroxine",
+    "levothyroxine": "levothyroxine",
+    "lévothyroxine": "levothyroxine",
+    "thyrofix": "levothyroxine",
+    "tardyferon": "ferrous_sulfate",
+    "tardyféron": "ferrous_sulfate",
+    "ferograd": "ferrous_sulfate",
+    "timofral": "ferrous_sulfate",
+    "fero-grad": "ferrous_sulfate",
+    "ferrous sulfate": "ferrous_sulfate",
+    "sulfate ferreux": "ferrous_sulfate",
+    "fer": "ferrous_sulfate",
+    "iron": "ferrous_sulfate",
+    "fumafer": "ferrous_sulfate",
+    "cacit": "calcium",
+    "caltrate": "calcium",
+    "orocal": "calcium",
+    "calperos": "calcium",
+    "ideos": "calcium",
+    "idéos": "calcium",
+    "calcium": "calcium",
+    "carbonate de calcium": "calcium",
+    "calcium carbonate": "calcium",
+    "magne b6": "magnesium",
+    "magné b6": "magnesium",
+    "megamag": "magnesium",
+    "magnesium": "magnesium",
+    "magnésium": "magnesium",
+    "ciflox": "ciprofloxacin",
+    "cipro": "ciprofloxacin",
+    "ciprofloxacine": "ciprofloxacin",
+    "ciprofloxacin": "ciprofloxacin",
+    "clamoxyl": "amoxicillin",
+    "augmentin": "amoxicillin",
+    "amoxicilline": "amoxicillin",
+    "amoxicillin": "amoxicillin",
+    "amoxil": "amoxicillin",
+    "zithromax": "azithromycin",
+    "azithromycine": "azithromycin",
+    "azithromycin": "azithromycin",
+    "doxycycline": "doxycycline",
+    "tolexine": "doxycycline",
+    "doxypalu": "doxycycline",
+    "vibramycin": "doxycycline",
+    "glucophage": "metformin",
+    "stagid": "metformin",
+    "metformine": "metformin",
+    "metformin": "metformin",
+    "eucreas": "metformin",
+    "mopral": "omeprazole",
+    "zoltum": "omeprazole",
+    "prilosec": "omeprazole",
+    "omeprazole": "omeprazole",
+    "oméprazole": "omeprazole",
+    "inexium": "omeprazole",
+    "esomeprazole": "omeprazole",
+    "ésoméprazole": "omeprazole",
+    "zocor": "simvastatin",
+    "lodales": "simvastatin",
+    "simvastatine": "simvastatin",
+    "simvastatin": "simvastatin",
+    "tahor": "atorvastatin",
+    "lipitor": "atorvastatin",
+    "atorvastatine": "atorvastatin",
+    "atorvastatin": "atorvastatin",
+    "triatec": "ramipril",
+    "ramipril": "ramipril",
+    "altace": "ramipril",
+    "zestril": "lisinopril",
+    "prinivil": "lisinopril",
+    "lisinopril": "lisinopril",
+    "lasilix": "furosemide",
+    "lasix": "furosemide",
+    "furosemide": "furosemide",
+    "furosémide": "furosemide",
+    "aldactone": "spironolactone",
+    "spironolactone": "spironolactone",
+    "topalgic": "tramadol",
+    "contramal": "tramadol",
+    "ixprim": "tramadol",
+    "zaldiar": "tramadol",
+    "tramadol": "tramadol",
+    "ultram": "tramadol",
+    "prozac": "fluoxetine",
+    "fluoxetine": "fluoxetine",
+    "fluoxétine": "fluoxetine",
+    "digoxine": "digoxin",
+    "digoxin": "digoxin",
+    "lanoxin": "digoxin",
+    "hemigoxine": "digoxin",
+    "cortancyl": "prednisone",
+    "prednisone": "prednisone",
+    "solupred": "prednisone",
+    "prednisolone": "prednisone",
+    "fosamax": "alendronate",
+    "alendronate": "alendronate",
+    "acide alendronique": "alendronate"
+  }
+}

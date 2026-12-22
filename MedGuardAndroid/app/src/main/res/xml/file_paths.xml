@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="camera_images"
+        path="scans/" />
+    <cache-path
+        name="cache_pdf"
+        path="." />
+    <external-cache-path
+        name="external_scans"
+        path="scans/" />
+</paths>
